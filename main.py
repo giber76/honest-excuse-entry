@@ -3,6 +3,8 @@
 
 import os
 
+# The confession is the joke: two competing "top priority" claims, and the
+# tie-breaker was biscuits, not importance. Honest, specific, boss-safe.
 LINE = (
     "Sorry, boss \u2014 you and the other team both said 'top priority' "
     "on Monday, so I did theirs first: they bring the good biscuits, "
